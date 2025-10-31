@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Coctel - Inicio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logopestana.png" sizes="64x64">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+  <!-- ENCABEZADO -->
+  <header class="encabezado">
+    <div class="logo-contenedor">
+      <img src="imagenes/logo.jpg" alt="Logo de Luxury Coctel" class="logo">
+    </div>
+
+    <div class="titulo-contenedor">
+      <h1>LUXURY COCTEL</h1>
+    </div>
+
+    <nav class="botones-contenedor">
+      <a href="index.html" class="menu-boton">Inicio</a>
+      <a href="empresa.html" class="menu-boton">Empresa</a>
+      <a href="productos.html" class="menu-boton">Productos</a>
+      <a href="contactenos.html" class="menu-boton">Contáctenos</a>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="inicio-grid">
+    <a href="productos.html" class="seccion-link">
+      <div class="seccion-inicio">
+        <h2>Nuestros Cocteles</h2>
+        <p>Explora nuestra exclusiva carta de cocteles clásicos y de autor, perfectos para cualquier ocasión.</p>
+        <img src="imagenes/carta.jfif" alt="Cocteles variados">
+      </div>
+    </a>
+
+    <a href="empresa.html" class="seccion-link">
+      <div class="seccion-inicio">
+        <h2>Nuestra Historia</h2>
+        <p>Conoce la pasión y el arte detrás de cada uno de nuestros cocteles. Una experiencia de sabor única.</p>
+        <img src="imagenes/historia.jfif" alt="Barman preparando un coctel">
+      </div>
+    </a>
+
+    <a href="contactenos.html" class="seccion-link">
+      <div class="seccion-inicio">
+        <h2>Contáctenos</h2>
+        <p>Envíanos tu pedido y te lo haremos llegar a la puerta para que degustes estos sabores únicos.</p>
+        <img src="imagenes/evento.jfif" alt="Evento con cocteles">
+      </div>
+    </a>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    &copy; 2025 Luxury Coctel. Derechos Reservados.
+
+    <!-- Icono del chatbot -->
+    <button id="chatbot-icon" aria-label="Abrir Chatbot Coctelero">
+      <i class="fas fa-cocktail"></i>
+    </button>
+
+    <!-- Ventana del chatbot -->
+    <div id="chatbot-window" class="hidden">
+      <div id="chat-header">
+        🍸 Bartender
+        <button id="close-chat" aria-label="Cerrar Chat">&times;</button>
+      </div>
+
+      <div id="chat-messages"></div>
+
+      <div id="chat-input-area">
+        <input type="text" id="user-input" placeholder="Pregunta sobre cócteles...">
+        <button id="send-btn" aria-label="Enviar Mensaje">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
+
+
+
+
+  
